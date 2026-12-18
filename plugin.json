@@ -1,0 +1,17 @@
+{
+  "name": "str-working-capital-ar-ap-cycle",
+  "displayName": "Shortening Cash Conversion Cycles via AR/AP Terms and Collections (Rút ngắn chu kỳ chuyển đổi tiền mặt qua quản trị công nợ phải thu và phải trả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-working-capital-ar-ap-cycle",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Shortening Cash Conversion Cycles via AR/AP Terms and Collections | Rút ngắn chu kỳ chuyển đổi tiền mặt qua quản trị công nợ phải thu và phải trả - Tối ưu hóa thời gian thu hồi công nợ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-working-capital-ar-ap-cycle (Rút ngắn chu kỳ chuyển đổi tiền mặt qua quản trị công nợ phải thu và phải trả) to my current task",
+    "Validate inputs and checklist for str-working-capital-ar-ap-cycle"
+  ]
+}
